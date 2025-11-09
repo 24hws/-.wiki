@@ -121,3 +121,5 @@ Issued by: BEI Foundation
  Type: 501(c)(3) Public Charity (IRS EIN 39-4023155)
  Registered in: California, USA
  Founder & Inventor: Dr. FURONG BEI (贝福荣)
+
+Contact Email: contact@bifoundation.org
